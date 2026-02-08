@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Result Calculator</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Result Calculator</h1>
+
+    <input type="text" id="name" placeholder="Student Name">
+
+    <input type="number" id="m1" placeholder="Subject 1 Marks">
+    <input type="number" id="m2" placeholder="Subject 2 Marks">
+    <input type="number" id="m3" placeholder="Subject 3 Marks">
+
+    <button onclick="calculateResult()">Calculate Result</button>
+
+    <div class="result">
+        <p id="total"></p>
+        <p id="average"></p>
+        <p id="grade"></p>
+    </div>
+</div>
+
+<script src="student.js"></script>
+</body>
+</html>
